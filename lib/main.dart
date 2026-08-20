@@ -30,6 +30,10 @@ class StudentProfile extends StatelessWidget {
     return Scaffold(
       appBar: AppBar(
         title: const Text('Student Profile'),
+        style: const TextStyle(
+          color: Colors.yellow,
+          fontWeight: FontWeight.bold,
+        ),
         centerTitle: true,
       ),
       body: SingleChildScrollView(
