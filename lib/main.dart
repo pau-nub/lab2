@@ -29,11 +29,11 @@ class StudentProfile extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: const Text('Student Profile'),
-        style: const TextStyle(
-          color: Colors.yellow,
-          fontWeight: FontWeight.bold,
+        title: Text(
+          'Student Profile',
+          style: TextStyle(color: Colors.white, fontWeight: FontWeight.bold)
         ),
+        backgroundColor: Colors.yellow.shade700,
         centerTitle: true,
       ),
       body: SingleChildScrollView(
